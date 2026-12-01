@@ -940,6 +940,33 @@ footer{
   .ready-cta-btn{align-self:center}
 }
 
+/* ---------- Child Safety Certification section ---------- */
+.cert-grid{
+  display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;
+}
+.cert-text h2{margin-bottom:20px}
+.cert-text p{color:var(--ink-soft);font-size:1.02rem;margin-bottom:14px;max-width:580px}
+.cert-text strong{color:var(--ink)}
+.cert-images{position:relative;min-height:380px}
+.cert-img{position:absolute;overflow:hidden;background:#fff;
+  padding:12px;border-radius:4px;
+  box-shadow:0 12px 32px rgba(25,74,88,.18);
+}
+.cert-img img{width:100%;height:auto;display:block;border-radius:2px}
+.cert-img-main{top:30px;left:20px;width:300px;transform:rotate(-4deg);z-index:1}
+.cert-img-float{top:40px;right:0;width:200px;transform:rotate(5deg);z-index:2}
+@media (max-width:880px){
+  .cert-grid{grid-template-columns:1fr;gap:36px}
+  .cert-images{min-height:340px}
+  .cert-img-main{width:260px}
+  .cert-img-float{width:170px}
+}
+@media (max-width:500px){
+  .cert-images{min-height:300px}
+  .cert-img-main{left:0;width:220px}
+  .cert-img-float{width:140px;right:10px}
+}
+
 /* ---------- Video wrapper ---------- */
 .video-wrap{
   max-width:860px;margin:36px auto 0;
